@@ -67,7 +67,7 @@ For different input combinations generate the timing diagram.
 ```
 Program to design a full adder and full subtractor circuit and verify its truth table in quartus using Verilog programming. 
 
-RegisterNumber: 212224240151
+RegisterNumber: 212225040386
 ```
 **Full Adder**
 
